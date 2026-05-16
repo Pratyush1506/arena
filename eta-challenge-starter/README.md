@@ -1,3 +1,5 @@
+source .venv/bin/activate
+jupyter notebook
 # The ETA Challenge
 
 *A Gobblecube take-home: build the ride-hailing ETA engine.*
